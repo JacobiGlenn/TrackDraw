@@ -1,0 +1,29 @@
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+*.egg-info/
+.eggs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# AbsoluteTouchEx (download separately, see AbsoluteTouchEx/README.txt)
+AbsoluteTouchEx/atloader.exe
+AbsoluteTouchEx/atdll.dll

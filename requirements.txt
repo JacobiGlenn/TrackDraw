@@ -1,0 +1,4 @@
+# TrackDraw — Python 3.10+ on Windows.
+# Uses only stdlib + tkinter (built-in). Win32 via ctypes (no pywin32 required).
+# Optional for packaging:
+# pyinstaller>=6.0.0
